@@ -35,14 +35,14 @@ I am a Project Manager who connects product goals, engineering execution, stakeh
 <!-- CONTRIBUTION-STATS:START -->
 Automatically generated from the GitHub contribution calendar for `rdnsa`.
 
-- **Last updated:** `December 10, 2026 at 08:19 PM Asia/Jakarta`
-- **Period:** `2025-12-07` to `2026-12-10`
-- **Total contributions:** `1,070`
-- **Commit contributions:** `1,041` across `14` repositories
-- **Active days:** `252`
-- **Latest active streak:** `229 days` (April 25, 2026 to December 09, 2026)
-- **Longest streak:** `229 days` (April 25, 2026 to December 09, 2026)
-- **Private/restricted:** `0 private/restricted contributions detected`
+- **Last updated:** `December 11, 2026 at 03:56 PM Asia/Jakarta`
+- **Period:** `2025-12-07` to `2026-12-11`
+- **Total contributions:** `2,622`
+- **Commit contributions:** `1,044` across `14` repositories
+- **Active days:** `304`
+- **Latest active streak:** `235 days` (April 21, 2026 to December 11, 2026)
+- **Longest streak:** `235 days` (April 21, 2026 to December 11, 2026)
+- **Private/restricted:** `1,549 private/restricted contributions`
 
 > The dashboard and snake follow GitHub's official contribution graph. Empty days usually mean GitHub did not count a commit for that date yet, or the commit did not meet GitHub contribution rules such as verified author email, default branch or gh-pages branch, non-fork repository, private contribution settings, and a CONTRIBUTION_TOKEN with read:user scope.
 
@@ -50,16 +50,16 @@ Automatically generated from the GitHub contribution calendar for `rdnsa`.
 
 | Metric | Value |
 | --- | ---: |
-| Active days | 29 |
-| Empty days | 1 |
-| Contributions | 82 |
-| Commits | 81 |
+| Active days | 30 |
+| Empty days | 0 |
+| Contributions | 174 |
+| Commits | 82 |
 
 ### Official Breakdown
 
 | Type | Total |
 | --- | ---: |
-| Commits | 1,041 |
+| Commits | 1,044 |
 | Pull requests | 15 |
 | Pull request reviews | 0 |
 | Issues | 0 |
@@ -69,18 +69,19 @@ Automatically generated from the GitHub contribution calendar for `rdnsa`.
 
 | Month | Active days | Contributions | Commits |
 | --- | ---: | ---: | ---: |
-| December 2026 | 9 | 30 | 29 |
-| November 2026 | 30 | 110 | 110 |
-| October 2026 | 31 | 129 | 129 |
-| September 2026 | 30 | 164 | 162 |
-| August 2026 | 31 | 134 | 16 |
-| July 2026 | 31 | 124 | 0 |
-| June 2026 | 30 | 119 | 0 |
-| May 2026 | 31 | 140 | 10 |
-| April 2026 | 14 | 75 | 27 |
-| March 2026 | 1 | 5 | 3 |
-| January 2026 | 3 | 9 | 8 |
-| December 2025 | 11 | 31 | 25 |
+| December 2026 | 11 | 64 | 32 |
+| November 2026 | 30 | 214 | 110 |
+| October 2026 | 31 | 258 | 129 |
+| September 2026 | 30 | 303 | 158 |
+| August 2026 | 31 | 310 | 16 |
+| July 2026 | 31 | 456 | 0 |
+| June 2026 | 30 | 296 | 0 |
+| May 2026 | 31 | 244 | 10 |
+| April 2026 | 27 | 243 | 27 |
+| March 2026 | 9 | 71 | 3 |
+| February 2026 | 10 | 19 | 0 |
+| January 2026 | 17 | 93 | 8 |
+| December 2025 | 16 | 51 | 25 |
 
 ### Commit Sources
 
@@ -88,8 +89,8 @@ Some repository details were truncated by the GraphQL limit; total contributions
 
 | Repository | Visibility | Commit days | Commits |
 | --- | --- | ---: | ---: |
-| [rdnsa/rdnsa](https://github.com/rdnsa/rdnsa) | Public | 100 | 313 |
-| [rdnsa/AI-complaint](https://github.com/rdnsa/AI-complaint) | Public | 21 | 88 |
+| [rdnsa/rdnsa](https://github.com/rdnsa/rdnsa) | Public | 100 | 310 |
+| [rdnsa/AI-complaint](https://github.com/rdnsa/AI-complaint) | Public | 22 | 90 |
 | [rdnsa/porto](https://github.com/rdnsa/porto) | Public | 7 | 24 |
 | [rdnsa/go-auth-backend](https://github.com/rdnsa/go-auth-backend) | Public | 11 | 22 |
 | [rdnsa/family](https://github.com/rdnsa/family) | Public | 1 | 16 |
@@ -102,256 +103,308 @@ Some repository details were truncated by the GraphQL limit; total contributions
 
 | Date | Month | Contributions | Commits |
 | --- | --- | ---: | ---: |
+| December 11, 2026 | December 2026 | 2 | 0 |
+| December 10, 2026 | December 2026 | 4 | 3 |
 | December 09, 2026 | December 2026 | 8 | 7 |
-| December 08, 2026 | December 2026 | 10 | 10 |
+| December 08, 2026 | December 2026 | 12 | 10 |
 | December 07, 2026 | December 2026 | 1 | 1 |
-| December 06, 2026 | December 2026 | 3 | 3 |
+| December 06, 2026 | December 2026 | 6 | 3 |
 | December 05, 2026 | December 2026 | 2 | 2 |
 | December 04, 2026 | December 2026 | 2 | 2 |
-| December 03, 2026 | December 2026 | 1 | 1 |
-| December 02, 2026 | December 2026 | 1 | 1 |
+| December 03, 2026 | December 2026 | 17 | 1 |
+| December 02, 2026 | December 2026 | 8 | 1 |
 | December 01, 2026 | December 2026 | 2 | 2 |
 | November 30, 2026 | November 2026 | 1 | 1 |
 | November 29, 2026 | November 2026 | 3 | 3 |
-| November 28, 2026 | November 2026 | 2 | 2 |
-| November 27, 2026 | November 2026 | 2 | 2 |
-| November 26, 2026 | November 2026 | 2 | 2 |
-| November 25, 2026 | November 2026 | 2 | 2 |
+| November 28, 2026 | November 2026 | 6 | 2 |
+| November 27, 2026 | November 2026 | 5 | 2 |
+| November 26, 2026 | November 2026 | 9 | 2 |
+| November 25, 2026 | November 2026 | 6 | 2 |
 | November 24, 2026 | November 2026 | 2 | 2 |
-| November 23, 2026 | November 2026 | 2 | 2 |
-| November 22, 2026 | November 2026 | 3 | 3 |
-| November 21, 2026 | November 2026 | 3 | 3 |
-| November 20, 2026 | November 2026 | 6 | 6 |
-| November 19, 2026 | November 2026 | 2 | 2 |
+| November 23, 2026 | November 2026 | 6 | 2 |
+| November 22, 2026 | November 2026 | 15 | 3 |
+| November 21, 2026 | November 2026 | 7 | 3 |
+| November 20, 2026 | November 2026 | 13 | 6 |
+| November 19, 2026 | November 2026 | 8 | 2 |
 | November 18, 2026 | November 2026 | 3 | 3 |
-| November 17, 2026 | November 2026 | 2 | 2 |
+| November 17, 2026 | November 2026 | 8 | 2 |
 | November 16, 2026 | November 2026 | 2 | 2 |
 | November 15, 2026 | November 2026 | 3 | 3 |
 | November 14, 2026 | November 2026 | 3 | 3 |
-| November 13, 2026 | November 2026 | 4 | 4 |
-| November 12, 2026 | November 2026 | 3 | 3 |
+| November 13, 2026 | November 2026 | 6 | 4 |
+| November 12, 2026 | November 2026 | 4 | 3 |
 | November 11, 2026 | November 2026 | 2 | 2 |
-| November 10, 2026 | November 2026 | 10 | 10 |
+| November 10, 2026 | November 2026 | 20 | 10 |
 | November 09, 2026 | November 2026 | 8 | 8 |
 | November 08, 2026 | November 2026 | 3 | 3 |
 | November 07, 2026 | November 2026 | 3 | 3 |
 | November 06, 2026 | November 2026 | 3 | 3 |
-| November 05, 2026 | November 2026 | 9 | 9 |
-| November 04, 2026 | November 2026 | 13 | 13 |
-| November 03, 2026 | November 2026 | 4 | 4 |
-| November 02, 2026 | November 2026 | 2 | 2 |
+| November 05, 2026 | November 2026 | 13 | 9 |
+| November 04, 2026 | November 2026 | 17 | 13 |
+| November 03, 2026 | November 2026 | 18 | 4 |
+| November 02, 2026 | November 2026 | 14 | 2 |
 | November 01, 2026 | November 2026 | 3 | 3 |
 | October 31, 2026 | October 2026 | 4 | 4 |
 | October 30, 2026 | October 2026 | 3 | 3 |
 | October 29, 2026 | October 2026 | 13 | 13 |
 | October 28, 2026 | October 2026 | 3 | 3 |
-| October 27, 2026 | October 2026 | 8 | 8 |
-| October 26, 2026 | October 2026 | 3 | 3 |
+| October 27, 2026 | October 2026 | 12 | 8 |
+| October 26, 2026 | October 2026 | 12 | 3 |
 | October 25, 2026 | October 2026 | 4 | 4 |
 | October 24, 2026 | October 2026 | 4 | 4 |
 | October 23, 2026 | October 2026 | 5 | 5 |
-| October 22, 2026 | October 2026 | 6 | 6 |
-| October 21, 2026 | October 2026 | 4 | 4 |
-| October 20, 2026 | October 2026 | 4 | 4 |
-| October 19, 2026 | October 2026 | 3 | 3 |
+| October 22, 2026 | October 2026 | 13 | 6 |
+| October 21, 2026 | October 2026 | 6 | 4 |
+| October 20, 2026 | October 2026 | 10 | 4 |
+| October 19, 2026 | October 2026 | 9 | 3 |
 | October 18, 2026 | October 2026 | 4 | 4 |
 | October 17, 2026 | October 2026 | 4 | 4 |
-| October 16, 2026 | October 2026 | 4 | 4 |
-| October 15, 2026 | October 2026 | 4 | 4 |
-| October 14, 2026 | October 2026 | 4 | 4 |
-| October 13, 2026 | October 2026 | 7 | 7 |
-| October 12, 2026 | October 2026 | 2 | 2 |
+| October 16, 2026 | October 2026 | 11 | 4 |
+| October 15, 2026 | October 2026 | 7 | 4 |
+| October 14, 2026 | October 2026 | 22 | 4 |
+| October 13, 2026 | October 2026 | 25 | 7 |
+| October 12, 2026 | October 2026 | 9 | 2 |
 | October 11, 2026 | October 2026 | 3 | 3 |
 | October 10, 2026 | October 2026 | 3 | 3 |
-| October 09, 2026 | October 2026 | 3 | 3 |
-| October 08, 2026 | October 2026 | 3 | 3 |
-| October 07, 2026 | October 2026 | 3 | 3 |
-| October 06, 2026 | October 2026 | 3 | 3 |
-| October 05, 2026 | October 2026 | 3 | 3 |
+| October 09, 2026 | October 2026 | 12 | 3 |
+| October 08, 2026 | October 2026 | 4 | 3 |
+| October 07, 2026 | October 2026 | 9 | 3 |
+| October 06, 2026 | October 2026 | 15 | 3 |
+| October 05, 2026 | October 2026 | 17 | 3 |
 | October 04, 2026 | October 2026 | 4 | 4 |
 | October 03, 2026 | October 2026 | 4 | 4 |
 | October 02, 2026 | October 2026 | 4 | 4 |
 | October 01, 2026 | October 2026 | 3 | 3 |
-| September 30, 2026 | September 2026 | 4 | 4 |
-| September 29, 2026 | September 2026 | 4 | 4 |
-| September 28, 2026 | September 2026 | 6 | 6 |
+| September 30, 2026 | September 2026 | 18 | 4 |
+| September 29, 2026 | September 2026 | 13 | 4 |
+| September 28, 2026 | September 2026 | 11 | 6 |
 | September 27, 2026 | September 2026 | 4 | 4 |
 | September 26, 2026 | September 2026 | 18 | 18 |
-| September 25, 2026 | September 2026 | 8 | 7 |
+| September 25, 2026 | September 2026 | 21 | 7 |
 | September 24, 2026 | September 2026 | 6 | 6 |
-| September 23, 2026 | September 2026 | 8 | 8 |
+| September 23, 2026 | September 2026 | 16 | 8 |
 | September 22, 2026 | September 2026 | 4 | 4 |
-| September 21, 2026 | September 2026 | 3 | 3 |
+| September 21, 2026 | September 2026 | 10 | 3 |
 | September 20, 2026 | September 2026 | 4 | 4 |
-| September 19, 2026 | September 2026 | 4 | 4 |
-| September 18, 2026 | September 2026 | 4 | 4 |
+| September 19, 2026 | September 2026 | 6 | 4 |
+| September 18, 2026 | September 2026 | 8 | 4 |
 | September 17, 2026 | September 2026 | 4 | 4 |
 | September 16, 2026 | September 2026 | 4 | 4 |
-| September 15, 2026 | September 2026 | 6 | 6 |
-| September 14, 2026 | September 2026 | 3 | 3 |
+| September 15, 2026 | September 2026 | 12 | 6 |
+| September 14, 2026 | September 2026 | 10 | 3 |
 | September 13, 2026 | September 2026 | 4 | 4 |
 | September 12, 2026 | September 2026 | 4 | 4 |
-| September 11, 2026 | September 2026 | 7 | 7 |
-| September 10, 2026 | September 2026 | 4 | 4 |
-| September 09, 2026 | September 2026 | 4 | 4 |
-| September 08, 2026 | September 2026 | 4 | 4 |
-| September 07, 2026 | September 2026 | 4 | 4 |
+| September 11, 2026 | September 2026 | 23 | 7 |
+| September 10, 2026 | September 2026 | 8 | 4 |
+| September 09, 2026 | September 2026 | 9 | 4 |
+| September 08, 2026 | September 2026 | 15 | 4 |
+| September 07, 2026 | September 2026 | 6 | 4 |
 | September 06, 2026 | September 2026 | 4 | 4 |
 | September 05, 2026 | September 2026 | 4 | 4 |
 | September 04, 2026 | September 2026 | 4 | 4 |
-| September 03, 2026 | September 2026 | 4 | 4 |
-| September 02, 2026 | September 2026 | 19 | 18 |
-| September 01, 2026 | September 2026 | 4 | 4 |
-| August 31, 2026 | August 2026 | 3 | 0 |
+| September 03, 2026 | September 2026 | 23 | 4 |
+| September 02, 2026 | September 2026 | 23 | 18 |
+| September 01, 2026 | September 2026 | 7 | 0 |
+| August 31, 2026 | August 2026 | 9 | 0 |
 | August 30, 2026 | August 2026 | 4 | 0 |
 | August 29, 2026 | August 2026 | 3 | 0 |
-| August 28, 2026 | August 2026 | 2 | 0 |
-| August 27, 2026 | August 2026 | 2 | 0 |
-| August 26, 2026 | August 2026 | 4 | 0 |
+| August 28, 2026 | August 2026 | 6 | 0 |
+| August 27, 2026 | August 2026 | 6 | 0 |
+| August 26, 2026 | August 2026 | 16 | 0 |
 | August 25, 2026 | August 2026 | 4 | 0 |
-| August 24, 2026 | August 2026 | 4 | 0 |
+| August 24, 2026 | August 2026 | 28 | 0 |
 | August 23, 2026 | August 2026 | 4 | 0 |
 | August 22, 2026 | August 2026 | 4 | 0 |
 | August 21, 2026 | August 2026 | 4 | 0 |
-| August 20, 2026 | August 2026 | 4 | 0 |
-| August 19, 2026 | August 2026 | 4 | 0 |
+| August 20, 2026 | August 2026 | 13 | 0 |
+| August 19, 2026 | August 2026 | 11 | 0 |
 | August 18, 2026 | August 2026 | 4 | 0 |
 | August 17, 2026 | August 2026 | 3 | 0 |
-| August 16, 2026 | August 2026 | 4 | 0 |
-| August 15, 2026 | August 2026 | 4 | 0 |
-| August 14, 2026 | August 2026 | 4 | 0 |
-| August 13, 2026 | August 2026 | 4 | 0 |
+| August 16, 2026 | August 2026 | 10 | 0 |
+| August 15, 2026 | August 2026 | 6 | 0 |
+| August 14, 2026 | August 2026 | 14 | 0 |
+| August 13, 2026 | August 2026 | 10 | 0 |
 | August 12, 2026 | August 2026 | 4 | 0 |
-| August 11, 2026 | August 2026 | 4 | 0 |
-| August 10, 2026 | August 2026 | 4 | 0 |
+| August 11, 2026 | August 2026 | 16 | 0 |
+| August 10, 2026 | August 2026 | 12 | 0 |
 | August 09, 2026 | August 2026 | 4 | 0 |
 | August 08, 2026 | August 2026 | 4 | 0 |
-| August 07, 2026 | August 2026 | 4 | 0 |
-| August 06, 2026 | August 2026 | 4 | 0 |
-| August 05, 2026 | August 2026 | 4 | 0 |
-| August 04, 2026 | August 2026 | 4 | 0 |
-| August 03, 2026 | August 2026 | 4 | 0 |
+| August 07, 2026 | August 2026 | 6 | 0 |
+| August 06, 2026 | August 2026 | 6 | 0 |
+| August 05, 2026 | August 2026 | 29 | 0 |
+| August 04, 2026 | August 2026 | 15 | 0 |
+| August 03, 2026 | August 2026 | 30 | 0 |
 | August 02, 2026 | August 2026 | 21 | 16 |
 | August 01, 2026 | August 2026 | 4 | 0 |
-| July 31, 2026 | July 2026 | 4 | 0 |
-| July 30, 2026 | July 2026 | 4 | 0 |
-| July 29, 2026 | July 2026 | 4 | 0 |
-| July 28, 2026 | July 2026 | 4 | 0 |
-| July 27, 2026 | July 2026 | 4 | 0 |
+| July 31, 2026 | July 2026 | 6 | 0 |
+| July 30, 2026 | July 2026 | 9 | 0 |
+| July 29, 2026 | July 2026 | 30 | 0 |
+| July 28, 2026 | July 2026 | 13 | 0 |
+| July 27, 2026 | July 2026 | 26 | 0 |
 | July 26, 2026 | July 2026 | 4 | 0 |
 | July 25, 2026 | July 2026 | 4 | 0 |
-| July 24, 2026 | July 2026 | 4 | 0 |
-| July 23, 2026 | July 2026 | 4 | 0 |
-| July 22, 2026 | July 2026 | 4 | 0 |
-| July 21, 2026 | July 2026 | 4 | 0 |
+| July 24, 2026 | July 2026 | 19 | 0 |
+| July 23, 2026 | July 2026 | 41 | 0 |
+| July 22, 2026 | July 2026 | 33 | 0 |
+| July 21, 2026 | July 2026 | 45 | 0 |
 | July 20, 2026 | July 2026 | 4 | 0 |
-| July 19, 2026 | July 2026 | 4 | 0 |
-| July 18, 2026 | July 2026 | 4 | 0 |
-| July 17, 2026 | July 2026 | 4 | 0 |
-| July 16, 2026 | July 2026 | 4 | 0 |
-| July 15, 2026 | July 2026 | 4 | 0 |
-| July 14, 2026 | July 2026 | 4 | 0 |
-| July 13, 2026 | July 2026 | 4 | 0 |
+| July 19, 2026 | July 2026 | 7 | 0 |
+| July 18, 2026 | July 2026 | 5 | 0 |
+| July 17, 2026 | July 2026 | 8 | 0 |
+| July 16, 2026 | July 2026 | 32 | 0 |
+| July 15, 2026 | July 2026 | 24 | 0 |
+| July 14, 2026 | July 2026 | 17 | 0 |
+| July 13, 2026 | July 2026 | 12 | 0 |
 | July 12, 2026 | July 2026 | 4 | 0 |
-| July 11, 2026 | July 2026 | 4 | 0 |
-| July 10, 2026 | July 2026 | 4 | 0 |
-| July 09, 2026 | July 2026 | 4 | 0 |
-| July 08, 2026 | July 2026 | 4 | 0 |
-| July 07, 2026 | July 2026 | 4 | 0 |
-| July 06, 2026 | July 2026 | 4 | 0 |
-| July 05, 2026 | July 2026 | 4 | 0 |
+| July 11, 2026 | July 2026 | 5 | 0 |
+| July 10, 2026 | July 2026 | 8 | 0 |
+| July 09, 2026 | July 2026 | 8 | 0 |
+| July 08, 2026 | July 2026 | 6 | 0 |
+| July 07, 2026 | July 2026 | 10 | 0 |
+| July 06, 2026 | July 2026 | 12 | 0 |
+| July 05, 2026 | July 2026 | 10 | 0 |
 | July 04, 2026 | July 2026 | 4 | 0 |
-| July 03, 2026 | July 2026 | 4 | 0 |
-| July 02, 2026 | July 2026 | 4 | 0 |
-| July 01, 2026 | July 2026 | 4 | 0 |
-| June 30, 2026 | June 2026 | 4 | 0 |
-| June 29, 2026 | June 2026 | 4 | 0 |
+| July 03, 2026 | July 2026 | 17 | 0 |
+| July 02, 2026 | July 2026 | 13 | 0 |
+| July 01, 2026 | July 2026 | 20 | 0 |
+| June 30, 2026 | June 2026 | 8 | 0 |
+| June 29, 2026 | June 2026 | 15 | 0 |
 | June 28, 2026 | June 2026 | 4 | 0 |
 | June 27, 2026 | June 2026 | 4 | 0 |
-| June 26, 2026 | June 2026 | 4 | 0 |
-| June 25, 2026 | June 2026 | 4 | 0 |
-| June 24, 2026 | June 2026 | 4 | 0 |
-| June 23, 2026 | June 2026 | 4 | 0 |
-| June 22, 2026 | June 2026 | 4 | 0 |
+| June 26, 2026 | June 2026 | 21 | 0 |
+| June 25, 2026 | June 2026 | 11 | 0 |
+| June 24, 2026 | June 2026 | 23 | 0 |
+| June 23, 2026 | June 2026 | 7 | 0 |
+| June 22, 2026 | June 2026 | 33 | 0 |
 | June 21, 2026 | June 2026 | 4 | 0 |
 | June 20, 2026 | June 2026 | 4 | 0 |
-| June 19, 2026 | June 2026 | 4 | 0 |
-| June 18, 2026 | June 2026 | 4 | 0 |
-| June 17, 2026 | June 2026 | 4 | 0 |
+| June 19, 2026 | June 2026 | 8 | 0 |
+| June 18, 2026 | June 2026 | 12 | 0 |
+| June 17, 2026 | June 2026 | 8 | 0 |
 | June 16, 2026 | June 2026 | 4 | 0 |
-| June 15, 2026 | June 2026 | 3 | 0 |
+| June 15, 2026 | June 2026 | 23 | 0 |
 | June 14, 2026 | June 2026 | 4 | 0 |
 | June 13, 2026 | June 2026 | 4 | 0 |
 | June 12, 2026 | June 2026 | 4 | 0 |
-| June 11, 2026 | June 2026 | 4 | 0 |
-| June 10, 2026 | June 2026 | 4 | 0 |
-| June 09, 2026 | June 2026 | 4 | 0 |
-| June 08, 2026 | June 2026 | 4 | 0 |
+| June 11, 2026 | June 2026 | 5 | 0 |
+| June 10, 2026 | June 2026 | 15 | 0 |
+| June 09, 2026 | June 2026 | 7 | 0 |
+| June 08, 2026 | June 2026 | 12 | 0 |
 | June 07, 2026 | June 2026 | 4 | 0 |
 | June 06, 2026 | June 2026 | 4 | 0 |
-| June 05, 2026 | June 2026 | 4 | 0 |
-| June 04, 2026 | June 2026 | 4 | 0 |
-| June 03, 2026 | June 2026 | 4 | 0 |
-| June 02, 2026 | June 2026 | 4 | 0 |
+| June 05, 2026 | June 2026 | 22 | 0 |
+| June 04, 2026 | June 2026 | 8 | 0 |
+| June 03, 2026 | June 2026 | 9 | 0 |
+| June 02, 2026 | June 2026 | 5 | 0 |
 | June 01, 2026 | June 2026 | 4 | 0 |
 | May 31, 2026 | May 2026 | 4 | 0 |
 | May 30, 2026 | May 2026 | 4 | 0 |
 | May 29, 2026 | May 2026 | 4 | 0 |
-| May 28, 2026 | May 2026 | 4 | 0 |
+| May 28, 2026 | May 2026 | 9 | 0 |
 | May 27, 2026 | May 2026 | 4 | 0 |
-| May 26, 2026 | May 2026 | 4 | 0 |
-| May 25, 2026 | May 2026 | 4 | 0 |
+| May 26, 2026 | May 2026 | 6 | 0 |
+| May 25, 2026 | May 2026 | 7 | 0 |
 | May 24, 2026 | May 2026 | 4 | 0 |
 | May 23, 2026 | May 2026 | 4 | 0 |
-| May 22, 2026 | May 2026 | 4 | 0 |
-| May 21, 2026 | May 2026 | 4 | 0 |
-| May 20, 2026 | May 2026 | 4 | 0 |
-| May 19, 2026 | May 2026 | 5 | 1 |
-| May 18, 2026 | May 2026 | 4 | 0 |
+| May 22, 2026 | May 2026 | 6 | 0 |
+| May 21, 2026 | May 2026 | 5 | 0 |
+| May 20, 2026 | May 2026 | 6 | 0 |
+| May 19, 2026 | May 2026 | 22 | 1 |
+| May 18, 2026 | May 2026 | 8 | 0 |
 | May 17, 2026 | May 2026 | 4 | 0 |
 | May 16, 2026 | May 2026 | 4 | 0 |
-| May 15, 2026 | May 2026 | 9 | 5 |
-| May 14, 2026 | May 2026 | 4 | 0 |
-| May 13, 2026 | May 2026 | 5 | 0 |
-| May 12, 2026 | May 2026 | 6 | 0 |
-| May 11, 2026 | May 2026 | 4 | 0 |
+| May 15, 2026 | May 2026 | 10 | 5 |
+| May 14, 2026 | May 2026 | 6 | 0 |
+| May 13, 2026 | May 2026 | 13 | 0 |
+| May 12, 2026 | May 2026 | 22 | 0 |
+| May 11, 2026 | May 2026 | 8 | 0 |
 | May 10, 2026 | May 2026 | 4 | 0 |
-| May 09, 2026 | May 2026 | 4 | 0 |
-| May 08, 2026 | May 2026 | 4 | 0 |
-| May 07, 2026 | May 2026 | 4 | 0 |
-| May 06, 2026 | May 2026 | 9 | 4 |
-| May 05, 2026 | May 2026 | 4 | 0 |
+| May 09, 2026 | May 2026 | 6 | 0 |
+| May 08, 2026 | May 2026 | 7 | 0 |
+| May 07, 2026 | May 2026 | 6 | 0 |
+| May 06, 2026 | May 2026 | 16 | 4 |
+| May 05, 2026 | May 2026 | 22 | 0 |
 | May 04, 2026 | May 2026 | 4 | 0 |
 | May 03, 2026 | May 2026 | 4 | 0 |
 | May 02, 2026 | May 2026 | 6 | 0 |
-| May 01, 2026 | May 2026 | 4 | 0 |
+| May 01, 2026 | May 2026 | 9 | 0 |
 | April 30, 2026 | April 2026 | 8 | 3 |
-| April 29, 2026 | April 2026 | 4 | 0 |
-| April 28, 2026 | April 2026 | 19 | 10 |
-| April 27, 2026 | April 2026 | 6 | 2 |
-| April 26, 2026 | April 2026 | 8 | 0 |
+| April 29, 2026 | April 2026 | 8 | 0 |
+| April 28, 2026 | April 2026 | 41 | 10 |
+| April 27, 2026 | April 2026 | 13 | 2 |
+| April 26, 2026 | April 2026 | 10 | 0 |
 | April 25, 2026 | April 2026 | 4 | 0 |
-| April 22, 2026 | April 2026 | 1 | 0 |
-| April 18, 2026 | April 2026 | 7 | 0 |
+| April 24, 2026 | April 2026 | 20 | 0 |
+| April 23, 2026 | April 2026 | 8 | 0 |
+| April 22, 2026 | April 2026 | 10 | 0 |
+| April 21, 2026 | April 2026 | 6 | 0 |
+| April 19, 2026 | April 2026 | 12 | 0 |
+| April 18, 2026 | April 2026 | 8 | 0 |
+| April 17, 2026 | April 2026 | 22 | 0 |
+| April 16, 2026 | April 2026 | 5 | 0 |
 | April 15, 2026 | April 2026 | 1 | 1 |
+| April 13, 2026 | April 2026 | 15 | 0 |
 | April 12, 2026 | April 2026 | 8 | 5 |
-| April 10, 2026 | April 2026 | 3 | 2 |
-| April 07, 2026 | April 2026 | 3 | 2 |
+| April 11, 2026 | April 2026 | 1 | 0 |
+| April 10, 2026 | April 2026 | 5 | 2 |
+| April 09, 2026 | April 2026 | 4 | 0 |
+| April 07, 2026 | April 2026 | 4 | 2 |
+| April 06, 2026 | April 2026 | 4 | 0 |
+| April 05, 2026 | April 2026 | 4 | 0 |
 | April 04, 2026 | April 2026 | 1 | 1 |
 | April 03, 2026 | April 2026 | 2 | 1 |
-| March 20, 2026 | March 2026 | 5 | 3 |
+| April 02, 2026 | April 2026 | 14 | 0 |
+| April 01, 2026 | April 2026 | 5 | 0 |
+| March 31, 2026 | March 2026 | 15 | 0 |
+| March 30, 2026 | March 2026 | 26 | 0 |
+| March 27, 2026 | March 2026 | 3 | 0 |
+| March 25, 2026 | March 2026 | 3 | 0 |
+| March 20, 2026 | March 2026 | 7 | 3 |
+| March 17, 2026 | March 2026 | 4 | 0 |
+| March 15, 2026 | March 2026 | 5 | 0 |
+| March 09, 2026 | March 2026 | 1 | 0 |
+| March 06, 2026 | March 2026 | 7 | 0 |
+| February 26, 2026 | February 2026 | 1 | 0 |
+| February 23, 2026 | February 2026 | 1 | 0 |
+| February 22, 2026 | February 2026 | 3 | 0 |
+| February 20, 2026 | February 2026 | 1 | 0 |
+| February 18, 2026 | February 2026 | 1 | 0 |
+| February 16, 2026 | February 2026 | 1 | 0 |
+| February 12, 2026 | February 2026 | 2 | 0 |
+| February 11, 2026 | February 2026 | 1 | 0 |
+| February 10, 2026 | February 2026 | 3 | 0 |
+| February 05, 2026 | February 2026 | 5 | 0 |
+| January 28, 2026 | January 2026 | 9 | 0 |
+| January 26, 2026 | January 2026 | 12 | 0 |
 | January 24, 2026 | January 2026 | 7 | 6 |
-| January 05, 2026 | January 2026 | 1 | 1 |
-| January 02, 2026 | January 2026 | 1 | 1 |
+| January 23, 2026 | January 2026 | 4 | 0 |
+| January 22, 2026 | January 2026 | 1 | 0 |
+| January 21, 2026 | January 2026 | 3 | 0 |
+| January 19, 2026 | January 2026 | 1 | 0 |
+| January 16, 2026 | January 2026 | 7 | 0 |
+| January 15, 2026 | January 2026 | 7 | 0 |
+| January 14, 2026 | January 2026 | 1 | 0 |
+| January 13, 2026 | January 2026 | 5 | 0 |
+| January 09, 2026 | January 2026 | 1 | 0 |
+| January 08, 2026 | January 2026 | 13 | 0 |
+| January 07, 2026 | January 2026 | 5 | 0 |
+| January 06, 2026 | January 2026 | 7 | 0 |
+| January 05, 2026 | January 2026 | 7 | 1 |
+| January 02, 2026 | January 2026 | 3 | 1 |
+| December 31, 2025 | December 2025 | 1 | 0 |
+| December 30, 2025 | December 2025 | 7 | 0 |
 | December 29, 2025 | December 2025 | 1 | 1 |
 | December 28, 2025 | December 2025 | 1 | 1 |
 | December 27, 2025 | December 2025 | 1 | 0 |
 | December 26, 2025 | December 2025 | 1 | 1 |
-| December 24, 2025 | December 2025 | 1 | 1 |
+| December 24, 2025 | December 2025 | 2 | 1 |
 | December 22, 2025 | December 2025 | 1 | 1 |
 | December 19, 2025 | December 2025 | 1 | 1 |
+| December 18, 2025 | December 2025 | 7 | 0 |
 | December 17, 2025 | December 2025 | 1 | 1 |
-| December 15, 2025 | December 2025 | 1 | 1 |
+| December 15, 2025 | December 2025 | 2 | 1 |
+| December 12, 2025 | December 2025 | 2 | 0 |
+| December 11, 2025 | December 2025 | 1 | 0 |
 | December 10, 2025 | December 2025 | 9 | 6 |
 | December 09, 2025 | December 2025 | 13 | 11 |
 
