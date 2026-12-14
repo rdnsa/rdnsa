@@ -35,14 +35,14 @@ I am a Project Manager who connects product goals, engineering execution, stakeh
 <!-- CONTRIBUTION-STATS:START -->
 Automatically generated from the GitHub contribution calendar for `rdnsa`.
 
-- **Last updated:** `December 13, 2026 at 06:57 PM Asia/Jakarta`
-- **Period:** `2025-12-14` to `2026-12-13`
-- **Total contributions:** `2,631`
-- **Commit contributions:** `1,047` across `14` repositories
-- **Active days:** `301`
-- **Latest active streak:** `236 days` (April 21, 2026 to December 12, 2026)
-- **Longest streak:** `236 days` (April 21, 2026 to December 12, 2026)
-- **Private/restricted:** `1,555 private/restricted contributions`
+- **Last updated:** `December 14, 2026 at 10:36 AM Asia/Jakarta`
+- **Period:** `2025-12-14` to `2026-12-14`
+- **Total contributions:** `2,607`
+- **Commit contributions:** `1,031` across `14` repositories
+- **Active days:** `302`
+- **Latest active streak:** `237 days` (April 21, 2026 to December 13, 2026)
+- **Longest streak:** `237 days` (April 21, 2026 to December 13, 2026)
+- **Private/restricted:** `1,552 private/restricted contributions`
 
 > The dashboard and snake follow GitHub's official contribution graph. Empty days usually mean GitHub did not count a commit for that date yet, or the commit did not meet GitHub contribution rules such as verified author email, default branch or gh-pages branch, non-fork repository, private contribution settings, and a CONTRIBUTION_TOKEN with read:user scope.
 
@@ -52,27 +52,27 @@ Automatically generated from the GitHub contribution calendar for `rdnsa`.
 | --- | ---: |
 | Active days | 29 |
 | Empty days | 1 |
-| Contributions | 173 |
-| Commits | 78 |
+| Contributions | 171 |
+| Commits | 76 |
 
 ### Official Breakdown
 
 | Type | Total |
 | --- | ---: |
-| Commits | 1,047 |
-| Pull requests | 15 |
+| Commits | 1,031 |
+| Pull requests | 11 |
 | Pull request reviews | 0 |
 | Issues | 0 |
-| New repositories | 14 |
+| New repositories | 13 |
 
 ### Monthly Recap
 
 | Month | Active days | Contributions | Commits |
 | --- | ---: | ---: | ---: |
-| December 2026 | 12 | 73 | 35 |
+| December 2026 | 13 | 74 | 36 |
 | November 2026 | 30 | 214 | 110 |
 | October 2026 | 31 | 258 | 129 |
-| September 2026 | 30 | 303 | 150 |
+| September 2026 | 30 | 303 | 146 |
 | August 2026 | 31 | 310 | 16 |
 | July 2026 | 31 | 456 | 0 |
 | June 2026 | 30 | 296 | 0 |
@@ -89,13 +89,13 @@ Some repository details were truncated by the GraphQL limit; total contributions
 
 | Repository | Visibility | Commit days | Commits |
 | --- | --- | ---: | ---: |
-| [rdnsa/rdnsa](https://github.com/rdnsa/rdnsa) | Public | 100 | 305 |
+| [rdnsa/rdnsa](https://github.com/rdnsa/rdnsa) | Public | 100 | 302 |
 | [rdnsa/AI-complaint](https://github.com/rdnsa/AI-complaint) | Public | 22 | 90 |
 | [rdnsa/porto](https://github.com/rdnsa/porto) | Public | 7 | 24 |
-| [rdnsa/go-auth-backend](https://github.com/rdnsa/go-auth-backend) | Public | 11 | 22 |
 | [rdnsa/family](https://github.com/rdnsa/family) | Public | 1 | 16 |
 | [rdnsa/IM-luxury](https://github.com/rdnsa/IM-luxury) | Public | 3 | 15 |
 | [rdnsa/sentiment-analysis-gojek-grab-shabi](https://github.com/rdnsa/sentiment-analysis-gojek-grab-shabi) | Public | 6 | 12 |
+| [rdnsa/go-auth-backend](https://github.com/rdnsa/go-auth-backend) | Public | 9 | 9 |
 | [rdnsa/web-profile](https://github.com/rdnsa/web-profile) | Public | 2 | 6 |
 
 <details>
@@ -103,6 +103,7 @@ Some repository details were truncated by the GraphQL limit; total contributions
 
 | Date | Month | Contributions | Commits |
 | --- | --- | ---: | ---: |
+| December 13, 2026 | December 2026 | 1 | 1 |
 | December 12, 2026 | December 2026 | 8 | 2 |
 | December 11, 2026 | December 2026 | 3 | 1 |
 | December 10, 2026 | December 2026 | 4 | 3 |
@@ -202,7 +203,7 @@ Some repository details were truncated by the GraphQL limit; total contributions
 | September 07, 2026 | September 2026 | 6 | 4 |
 | September 06, 2026 | September 2026 | 4 | 4 |
 | September 05, 2026 | September 2026 | 4 | 4 |
-| September 04, 2026 | September 2026 | 4 | 4 |
+| September 04, 2026 | September 2026 | 4 | 0 |
 | September 03, 2026 | September 2026 | 23 | 0 |
 | September 02, 2026 | September 2026 | 23 | 14 |
 | September 01, 2026 | September 2026 | 7 | 0 |
