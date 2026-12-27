@@ -35,11 +35,11 @@ I am a Project Manager who connects product goals, engineering execution, stakeh
 <!-- CONTRIBUTION-STATS:START -->
 Automatically generated from the GitHub contribution calendar for `rdnsa`.
 
-- **Last updated:** `December 27, 2026 at 04:27 AM Asia/Jakarta`
-- **Period:** `2025-12-21` to `2026-12-26`
-- **Total contributions:** `2,811`
-- **Commit contributions:** `1,071` across `13` repositories
-- **Active days:** `311`
+- **Last updated:** `December 27, 2026 at 11:38 AM Asia/Jakarta`
+- **Period:** `2025-12-28` to `2026-12-27`
+- **Total contributions:** `2,812`
+- **Commit contributions:** `1,072` across `13` repositories
+- **Active days:** `307`
 - **Latest active streak:** `250 days` (April 21, 2026 to December 26, 2026)
 - **Longest streak:** `250 days` (April 21, 2026 to December 26, 2026)
 - **Private/restricted:** `1,716 private/restricted contributions`
@@ -50,16 +50,16 @@ Automatically generated from the GitHub contribution calendar for `rdnsa`.
 
 | Metric | Value |
 | --- | ---: |
-| Active days | 30 |
-| Empty days | 0 |
-| Contributions | 303 |
-| Commits | 87 |
+| Active days | 29 |
+| Empty days | 1 |
+| Contributions | 299 |
+| Commits | 86 |
 
 ### Official Breakdown
 
 | Type | Total |
 | --- | ---: |
-| Commits | 1,071 |
+| Commits | 1,072 |
 | Pull requests | 11 |
 | Pull request reviews | 0 |
 | Issues | 0 |
@@ -69,7 +69,7 @@ Automatically generated from the GitHub contribution calendar for `rdnsa`.
 
 | Month | Active days | Contributions | Commits |
 | --- | ---: | ---: | ---: |
-| December 2026 | 26 | 288 | 79 |
+| December 2026 | 26 | 289 | 80 |
 | November 2026 | 30 | 215 | 110 |
 | October 2026 | 31 | 258 | 129 |
 | September 2026 | 30 | 303 | 95 |
@@ -81,7 +81,7 @@ Automatically generated from the GitHub contribution calendar for `rdnsa`.
 | March 2026 | 9 | 71 | 3 |
 | February 2026 | 10 | 19 | 0 |
 | January 2026 | 17 | 93 | 8 |
-| December 2025 | 8 | 15 | 5 |
+| December 2025 | 4 | 10 | 2 |
 
 ### Commit Sources
 
@@ -89,7 +89,7 @@ Some repository details were truncated by the GraphQL limit; total contributions
 
 | Repository | Visibility | Commit days | Commits |
 | --- | --- | ---: | ---: |
-| [rdnsa/rdnsa](https://github.com/rdnsa/rdnsa) | Public | 100 | 286 |
+| [rdnsa/rdnsa](https://github.com/rdnsa/rdnsa) | Public | 100 | 287 |
 | [rdnsa/AI-complaint](https://github.com/rdnsa/AI-complaint) | Public | 22 | 90 |
 | [rdnsa/porto](https://github.com/rdnsa/porto) | Public | 10 | 32 |
 | [rdnsa/family](https://github.com/rdnsa/family) | Public | 1 | 16 |
@@ -103,7 +103,7 @@ Some repository details were truncated by the GraphQL limit; total contributions
 
 | Date | Month | Contributions | Commits |
 | --- | --- | ---: | ---: |
-| December 26, 2026 | December 2026 | 2 | 2 |
+| December 26, 2026 | December 2026 | 3 | 3 |
 | December 25, 2026 | December 2026 | 10 | 3 |
 | December 24, 2026 | December 2026 | 6 | 4 |
 | December 23, 2026 | December 2026 | 3 | 3 |
@@ -410,10 +410,6 @@ Some repository details were truncated by the GraphQL limit; total contributions
 | December 30, 2025 | December 2025 | 7 | 0 |
 | December 29, 2025 | December 2025 | 1 | 1 |
 | December 28, 2025 | December 2025 | 1 | 1 |
-| December 27, 2025 | December 2025 | 1 | 0 |
-| December 26, 2025 | December 2025 | 1 | 1 |
-| December 24, 2025 | December 2025 | 2 | 1 |
-| December 22, 2025 | December 2025 | 1 | 1 |
 
 </details>
 <!-- CONTRIBUTION-STATS:END -->
