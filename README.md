@@ -35,13 +35,13 @@ I am a Project Manager who connects product goals, engineering execution, stakeh
 <!-- CONTRIBUTION-STATS:START -->
 Automatically generated from the GitHub contribution calendar for `rdnsa`.
 
-- **Last updated:** `December 28, 2026 at 04:55 AM Asia/Jakarta`
-- **Period:** `2025-12-28` to `2026-12-27`
-- **Total contributions:** `2,814`
-- **Commit contributions:** `1,074` across `13` repositories
-- **Active days:** `308`
-- **Latest active streak:** `251 days` (April 21, 2026 to December 27, 2026)
-- **Longest streak:** `251 days` (April 21, 2026 to December 27, 2026)
+- **Last updated:** `December 28, 2026 at 12:00 PM Asia/Jakarta`
+- **Period:** `2025-12-28` to `2026-12-28`
+- **Total contributions:** `2,811`
+- **Commit contributions:** `1,071` across `13` repositories
+- **Active days:** `309`
+- **Latest active streak:** `252 days` (April 21, 2026 to December 28, 2026)
+- **Longest streak:** `252 days` (April 21, 2026 to December 28, 2026)
 - **Private/restricted:** `1,716 private/restricted contributions`
 
 > The dashboard and snake follow GitHub's official contribution graph. Empty days usually mean GitHub did not count a commit for that date yet, or the commit did not meet GitHub contribution rules such as verified author email, default branch or gh-pages branch, non-fork repository, private contribution settings, and a CONTRIBUTION_TOKEN with read:user scope.
@@ -52,14 +52,14 @@ Automatically generated from the GitHub contribution calendar for `rdnsa`.
 | --- | ---: |
 | Active days | 30 |
 | Empty days | 0 |
-| Contributions | 301 |
-| Commits | 88 |
+| Contributions | 297 |
+| Commits | 87 |
 
 ### Official Breakdown
 
 | Type | Total |
 | --- | ---: |
-| Commits | 1,074 |
+| Commits | 1,071 |
 | Pull requests | 11 |
 | Pull request reviews | 0 |
 | Issues | 0 |
@@ -69,7 +69,7 @@ Automatically generated from the GitHub contribution calendar for `rdnsa`.
 
 | Month | Active days | Contributions | Commits |
 | --- | ---: | ---: | ---: |
-| December 2026 | 27 | 291 | 82 |
+| December 2026 | 28 | 293 | 83 |
 | November 2026 | 30 | 215 | 110 |
 | October 2026 | 31 | 258 | 129 |
 | September 2026 | 30 | 303 | 91 |
@@ -89,21 +89,22 @@ Some repository details were truncated by the GraphQL limit; total contributions
 
 | Repository | Visibility | Commit days | Commits |
 | --- | --- | ---: | ---: |
-| [rdnsa/rdnsa](https://github.com/rdnsa/rdnsa) | Public | 100 | 285 |
+| [rdnsa/rdnsa](https://github.com/rdnsa/rdnsa) | Public | 100 | 286 |
 | [rdnsa/AI-complaint](https://github.com/rdnsa/AI-complaint) | Public | 22 | 90 |
 | [rdnsa/porto](https://github.com/rdnsa/porto) | Public | 10 | 32 |
 | [rdnsa/family](https://github.com/rdnsa/family) | Public | 1 | 16 |
 | [rdnsa/IM-luxury](https://github.com/rdnsa/IM-luxury) | Public | 3 | 15 |
 | [rdnsa/sentiment-analysis-gojek-grab-shabi](https://github.com/rdnsa/sentiment-analysis-gojek-grab-shabi) | Public | 6 | 12 |
-| [rdnsa/go-auth-backend](https://github.com/rdnsa/go-auth-backend) | Public | 7 | 7 |
 | [rdnsa/web-profile](https://github.com/rdnsa/web-profile) | Public | 2 | 6 |
+| [rdnsa/booking](https://github.com/rdnsa/booking) | Public | 1 | 6 |
 
 <details>
 <summary>Daily contribution log</summary>
 
 | Date | Month | Contributions | Commits |
 | --- | --- | ---: | ---: |
-| December 27, 2026 | December 2026 | 2 | 2 |
+| December 28, 2026 | December 2026 | 1 | 0 |
+| December 27, 2026 | December 2026 | 3 | 3 |
 | December 26, 2026 | December 2026 | 3 | 3 |
 | December 25, 2026 | December 2026 | 10 | 3 |
 | December 24, 2026 | December 2026 | 6 | 4 |
